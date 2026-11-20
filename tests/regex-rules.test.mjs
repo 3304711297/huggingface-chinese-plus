@@ -38,7 +38,7 @@ const fingerprint = (ruleList) =>
         .digest('hex');
 
 // 基线指纹:确认变更意图后重算并更新此常量(重算命令见 README「本地开发与测试 → 正则规则基线指纹」)
-const BASELINE_HASH = '02854e4aa31d83c12d219fd142c619a5f94b082f30cd139ec97258c3360e4461';
+const BASELINE_HASH = '88ecc4d049d423a438187acf96d338729c7fb6359eea6200d342814f6823f257';
 
 describe('正则规则数组稳定指纹(兜底层)', () => {
     test('规则数量与内容与基线一致', () => {
@@ -167,6 +167,42 @@ const SAMPLES = {
     110: { pos: "Config (3)", neg: "Config 3" },
     111: { pos: "Run 12 Models Instantly", neg: "Run 12 Models" },
     112: { pos: "+3 others", neg: "3 others" },
+    113: { pos: "Jan 5", neg: "January 5" },
+    114: { pos: "Feb 12", neg: "February 12" },
+    115: { pos: "Mar 1", neg: "March 1" },
+    116: { pos: "Apr 20", neg: "April 20" },
+    117: { pos: "May 8", neg: "May" },
+    118: { pos: "Jun 30", neg: "June 30" },
+    119: { pos: "Jul 4", neg: "July 4" },
+    120: { pos: "Aug 15", neg: "August 15" },
+    121: { pos: "Sep 9", neg: "September 9" },
+    122: { pos: "Oct 31", neg: "October 31" },
+    123: { pos: "Nov 2", neg: "November 2" },
+    124: { pos: "Dec 25", neg: "December 25" },
+    125: { pos: "5 Jan 2024", neg: "January 2024" },
+    126: { pos: "12 Feb 2024", neg: "February 2024" },
+    127: { pos: "1 Mar 2025", neg: "March 2025" },
+    128: { pos: "20 Apr 2025", neg: "April 2025" },
+    129: { pos: "8 May 2025", neg: "May 2025" },
+    130: { pos: "30 Jun 2025", neg: "June 2025" },
+    131: { pos: "4 Jul 2026", neg: "July 2026" },
+    132: { pos: "15 Aug 2026", neg: "August 2026" },
+    133: { pos: "9 Sep 2026", neg: "September 2026" },
+    134: { pos: "31 Oct 2026", neg: "October 2026" },
+    135: { pos: "2 Nov 2026", neg: "November 2026" },
+    136: { pos: "25 Dec 2026", neg: "December 2026" },
+    137: { pos: "January 2026", neg: "Jan 2026" },
+    138: { pos: "February 2026", neg: "Feb 2026" },
+    139: { pos: "March 2026", neg: "Mar 2026" },
+    140: { pos: "April 2026", neg: "Apr 2026" },
+    141: { pos: "May 2026", neg: "May" },
+    142: { pos: "June 2026", neg: "Jun 2026" },
+    143: { pos: "July 2026", neg: "Jul 2026" },
+    144: { pos: "August 2026", neg: "Aug 2026" },
+    145: { pos: "September 2026", neg: "Sep 2026" },
+    146: { pos: "October 2026", neg: "Oct 2026" },
+    147: { pos: "November 2026", neg: "Nov 2026" },
+    148: { pos: "December 2026", neg: "Dec 2026" },
 };
 
 describe('规则身份绑定(每条规则 ≥1 正例 + ≥1 反例)', () => {

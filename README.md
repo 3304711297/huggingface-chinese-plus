@@ -49,7 +49,7 @@
 
 ## ✨ 核心特性
 
-- **1897 条有效静态词条 + 113 条动态正则**：静态词典秒级查表匹配，动态时效文本（如 `Updated 3 hours ago`、`1.2k downloads`）走高性能正则清洗替换（数字口径与重算命令见「本地开发与测试」）。
+- **1897 条有效静态词条 + 149 条动态正则**：静态词典秒级查表匹配，动态时效文本（如 `Updated 3 hours ago`、`1.2k downloads`）走高性能正则清洗替换（数字口径与重算命令见「本地开发与测试」）。
 - **极致性能与流畅度**：`TreeWalker` 高效 DOM 遍历 + `MutationObserver` 增量收集 + `requestIdleCallback` 空闲批处理调度，保证页面滚动与点击 0 掉帧。
 - **严格的代码安全区保护**：代码高亮区、复制块、Monaco / CodeMirror 编辑器、Markdown 结构体绝不翻译，保证代码原样复制。
 - **全属性中文化**：深度覆盖 `placeholder`、`title`、`aria-label` 等 HTML 属性，鼠标悬停与无障碍提示全汉化。
@@ -106,7 +106,7 @@ huggingface-chinese-plus/
 ## 🛠️ 本地开发与测试
 
 ```bash
-# 1. 运行全量单测套件 (核心引擎 + 113 条正则规则 + 上游同步状态 + 构建防倒退校验)
+# 1. 运行全量单测套件 (核心引擎 + 149 条正则规则 + 上游同步状态 + 构建防倒退校验)
 node --test tests/i18n-core.test.mjs tests/regex-rules.test.mjs tests/check-upstream.test.mjs tests/build.test.mjs
 
 # 2. 手动执行上游词库同步检测
@@ -119,7 +119,7 @@ node --check huggingface-chinese-plus.user.js
 
 ### 🔢 词库规模口径与重算
 
-`1897 条有效静态词条 + 113 条正则规则` 的口径：静态词条取上游 `sources/hf-dict.json` 与
+`1897 条有效静态词条 + 149 条正则规则` 的口径：静态词条取上游 `sources/hf-dict.json` 与
 `sources/hf-supplement.json` 按 `build.mjs` 同序合并后，经 `i18n-core.mjs` 的 `buildIndex()`
 建索引得到的可查条目数（自动排除 `@comment` 开头的分节注释键，以及规范化后重复的键）；
 正则规则为两个词库数组长度之和。上游词库同步后这两个数字会变，改动时请重算：
