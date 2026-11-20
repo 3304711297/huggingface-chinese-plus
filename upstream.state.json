@@ -1,16 +1,16 @@
 {
-  "buildNumber": 5,
+  "buildNumber": 6,
   "sources": {
     "izhadu": {
       "status": "updated",
       "repoUsed": "izhadu/GreasyFork",
-      "checkedAt": "2026-09-27T11:21:22.474Z",
-      "lastChangedAt": "2026-09-27T11:21:22.474Z",
+      "checkedAt": "2026-11-20T06:09:54.118Z",
+      "lastChangedAt": "2026-11-20T06:09:54.118Z",
       "hashes": {
-        "sources/hf-dict.json": "7590715860e6c23a8f73869fe91b9fdacaca9c4d98bccdb2f728170d93ec2f52"
+        "sources/hf-dict.json": "61844fdc497e132a8cb7e389637347febc8a5db0e32fb6f6ed7245e02d26ad99"
       },
       "versions": {
-        "dict": "2026.09.28 15:30:00"
+        "dict": "2026.11.19 14:45:00"
       },
       "lastError": null
     }
